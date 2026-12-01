@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&display=swap">
 <link rel="stylesheet" href="card.css">
+<script>document.documentElement.classList.add("js");addEventListener("DOMContentLoaded",()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.2});document.querySelectorAll(".reveal").forEach(el=>io.observe(el))})</script>
 </head>
 <body>
 <main class="stage">
@@ -39,7 +40,7 @@
       </a>
     </nav>
 
-    <section class="projects" id="projects" aria-labelledby="pj">
+    <section class="projects reveal" id="projects" aria-labelledby="pj">
       <h2 id="pj">Проекты</h2>
       <p class="lead">Нажмите на логотип, чтобы открыть проект</p>
       <div class="capsule">
@@ -49,8 +50,7 @@
       </div>
     </section>
 
-    <p class="origin">Структура · <em>Германия</em><br>Стандарты · <em>Дубай</em><br>Внимание к деталям · <em>Япония</em></p>
-    <p class="foot">dushnilastudio.com</p>
+    <p class="origin reveal">Структура · <em>Германия</em><br>Стандарты · <em>Дубай</em><br>Внимание к деталям · <em>Япония</em></p>
   </div>
 </main>
 </body>
