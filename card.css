@@ -45,7 +45,10 @@ a{color:inherit;text-decoration:none}
 .hero{padding:64px 0 38px;text-align:center}
 .name{font-family:var(--serif);font-weight:300;font-size:clamp(48px,14vw,62px);line-height:.95;letter-spacing:-.01em}
 .name span{display:block}
-.role{margin:26px auto 0;max-width:30ch;font-size:15px;line-height:1.6;color:var(--ivory-70)}
+.exp{margin:18px auto 0;font-size:12px;letter-spacing:.06em;line-height:1.5;color:var(--ivory)}
+.exp span{display:block;margin-top:2px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ivory-70)}
+.claim{margin:34px auto 0;font-family:var(--serif);font-weight:300;font-size:30px;line-height:1.12;color:var(--ivory)}
+.role{margin:14px auto 0;max-width:30ch;font-size:15px;line-height:1.6;color:var(--ivory-70)}
 .role strong{color:var(--ivory);font-weight:500}
 .motto{margin:10px auto 0;font-family:"Cormorant Garamond",var(--serif);font-style:italic;font-weight:400;font-size:21px;line-height:1.3;color:var(--blush-200)}
 
@@ -61,7 +64,7 @@ a{color:inherit;text-decoration:none}
 .btn:active{transform:scale(.98)}
 
 /* проекты: овал с кругами из референса */
-.projects{margin-top:64px;text-align:center}
+.projects{margin-top:64px;padding-bottom:40px;text-align:center}
 .projects h2{font-family:var(--serif);font-weight:300;font-size:34px;line-height:1.1}
 .projects .lead{margin-top:10px;font-size:13px;line-height:1.6;color:var(--ivory-70)}
 .capsule{position:relative;margin:34px 0 0 14px;width:max-content;padding:10px;border:1px solid var(--ivory-hair);border-radius:999px;display:flex;flex-direction:column;gap:14px}
@@ -78,8 +81,6 @@ a{color:inherit;text-decoration:none}
 .tag.l{right:calc(100% + 30px);text-align:right}.tag.l::before{left:calc(100% + 6px)}.tag.l::after{left:calc(100% + 19px)}
 .orb:hover .tag{color:var(--ivory-70)}
 
-.origin{margin-top:64px;padding-top:26px;border-top:1px solid var(--ivory-hair);text-align:center;font-size:13px;line-height:1.9;color:var(--ivory-70)}
-.origin em{font-style:normal;color:var(--ivory)}
 
 /* страница проекта */
 .back{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ivory-70)}
@@ -100,9 +101,9 @@ a{color:inherit;text-decoration:none}
   @view-transition{navigation:auto}
   ::view-transition-old(root){animation:vt-out .35s var(--ease) both}
   ::view-transition-new(root){animation:vt-in .7s var(--ease) both}
-  .brand,.hero .name span,.hero .role,.actions,
+  .brand,.hero .name span,.hero .exp,.hero .claim,.hero .role,.actions,
   .back,.shot,.p-title,.p-kind,.p-text,.facts,.p-actions{animation:rise 1.3s var(--ease) both}
-  .hero .name span{animation-delay:.1s}.hero .name span:nth-child(2){animation-delay:.18s}.hero .role{animation-delay:.28s}.actions{animation-delay:.38s}
+  .hero .name span{animation-delay:.1s}.hero .name span:nth-child(2){animation-delay:.18s}.hero .exp{animation-delay:.24s}.hero .claim{animation-delay:.32s}.hero .role{animation-delay:.4s}.actions{animation-delay:.48s}
   .shot{animation-name:fade;animation-delay:.05s}.p-title{animation-delay:.15s}.p-kind{animation-delay:.22s}.p-text{animation-delay:.3s}.facts{animation-delay:.38s}.p-actions{animation-delay:.46s}
   .js .reveal{opacity:0;transform:translateY(22px);filter:blur(6px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease),filter 1.2s var(--ease)}
   .js .reveal.in{opacity:1;transform:none;filter:none}
